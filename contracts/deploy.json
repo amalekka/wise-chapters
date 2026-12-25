@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "WiseChapters2d3e",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
